@@ -1,0 +1,315 @@
+/*-------------- Header ------------- */
+#lagrandenavbar {
+    background-color: #ffffffff;
+    box-shadow: 0 4px 12px #ab7c46; /* ombre sous le header */
+    /* deplacement-horiz deplacement-vert flou couleur*/
+    padding: 20px 0; /* espace interne haut-bas */
+    border-radius: 20px;
+}
+
+#lagrandenavbar .container-fluid {
+    display: flex;
+    justify-content: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;     /* centrer horizontalement */
+}
+
+/* Logo */
+#lagrandenavbar .logo-container img {
+    height: 120px;
+}
+/* recherche + menu */
+#lagrandenavbar .right-column {
+    display: flex; /*activer flexbox*/
+    flex-direction: column; /* aligner les éléments verticalement */
+    align-items: center; /* centrer les éléments horizontalement */
+    width: 100%; /* occuper toute la largeur disponible */
+    gap: 15px; /* espace entre les éléments */
+}
+
+/* Recherche */
+#lagrandenavbar .search-container {
+    width: 100%;
+}
+
+#lagrandenavbar .search-container .d-flex {
+    width: 100%;
+    max-width: 100%;
+}
+
+#lagrandenavbar .form-control {
+    border-radius: 4px 0 0 4px;
+    border: 1px solid #ddd;
+    background-color: #fff8f0;
+    border-right: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    height: 40px;
+}
+/*modifier l’apparence du search quand il est sélectionné */
+#lagrandenavbar .form-control:focus {
+    box-shadow: none; /* enlever l'ombre par défaut eli aamlou bootstrap */
+    border-color: #000;
+}
+
+#lagrandenavbar .btn-outline-success {
+    border-radius: 0 4px 4px 0;
+    border: 1px solid #000000;
+    background-color: #ab7c46;
+    color: #ffffff;
+    padding: 0 20px;
+    height: 40px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+#lagrandenavbar .btn-outline-success:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+#resultsList li a { /* liste eli bech tatlaa fl recherche dynamique*/
+    text-decoration: none; /* enlever le soulignement */
+    color: black; /* texte noir */
+    display: block; /* pour que tout l'élément soit cliquable */
+}
+/* Menu */
+#lagrandenavbar .navbar-nav {
+    display: flex;
+    gap: 20px;  /* espace entre les éléments du menu */
+}
+
+#lagrandenavbar .nav-link {
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 0;
+    transition: color 0.2s ease;
+}
+
+#lagrandenavbar .nav-link:hover {
+    color: #000;
+}
+
+#lagrandenavbar .nav-link.active {
+    color: #000;
+    font-weight: 600;
+    border-bottom: 2px solid #000;
+}
+
+/* Menu hamburger */
+#lagrandenavbar .navbar-toggler {
+    border: none; /* enlever la bordure par défaut */
+    padding: 8px;
+}
+
+#lagrandenavbar .navbar-toggler:focus {
+    box-shadow: none;
+}
+/* ------------- Footer ----------*/
+#site-footer {
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px #ab7c46;
+    padding: 30px 20px;
+    border-radius: 20px;
+    max-width: 800px; /* largeur réduite pour le style vertical */
+    margin: 40px auto;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    color: #333;
+    text-align: center; /* centrer le contenu */
+}
+
+/* Chaque section empilée */
+.footer-section {
+    margin-bottom: 25px;
+}
+
+/* Titres */
+.footer-section h5 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Liens et textes */
+.footer-section p,
+.footer-section a {
+    font-size: 14px;
+    color: #333;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px; /* espace entre icône et texte */
+    margin-bottom: 8px;
+}
+
+.footer-section a:hover {
+    color: #ab7c46;
+}
+
+/* Icônes */
+.social-links img {
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    transition: transform 0.2s ease;
+}
+
+.social-links a:hover img {
+    transform: scale(1.2);
+}
+
+/* Footer bottom */
+.footer-bottom {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #555;
+}
+/* ------------- MEDIA QUERIES header et footer ----------- */
+
+/* ----- Mobiles (<768px) ----- */
+@media (max-width: 767px) {
+
+    /* Header */
+    #lagrandenavbar .container-fluid {
+        flex-direction: column;
+        /* empile logo + right-column verticalement */
+        align-items: center;
+        gap: 15px;
+    }
+
+    #lagrandenavbar .logo-container img {
+        height: 80px;
+        /* logo plus petit */
+    }
+
+    #lagrandenavbar .right-column {
+        width: 100%;
+        gap: 10px;
+        align-items: stretch;
+        /* étire les éléments à 100% */
+    }
+
+    #lagrandenavbar .search-container {
+        width: 100%;
+    }
+
+    #lagrandenavbar .form-control {
+        font-size: 12px;
+        height: 35px;
+        padding: 8px 12px;
+    }
+
+    #lagrandenavbar .btn-outline-success {
+        font-size: 12px;
+        height: 35px;
+        padding: 0 15px;
+    }
+
+    #lagrandenavbar .navbar-nav {
+        flex-direction: column;
+        /* menu vertical */
+        gap: 10px;
+        text-align: center;
+    }
+
+    #lagrandenavbar .nav-link {
+        font-size: 13px;
+        padding: 5px 0;
+    }
+
+    #lagrandenavbar .nav-link.active {
+        border-bottom: 1px solid #000;
+    }
+
+    /* Footer */
+    #site-footer {
+        width: 90%;
+        padding: 20px 15px;
+        text-align: center;
+    }
+
+    .footer-section h5 {
+        font-size: 14px;
+    }
+
+    .footer-section p,
+    .footer-section a {
+        font-size: 12px;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .social-links img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+}
+
+/* ----- Tablettes (768px à 991px) ----- */
+@media (min-width: 768px) and (max-width: 991px) {
+
+    /* Header */
+    #lagrandenavbar .container-fluid {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #lagrandenavbar .logo-container img {
+        height: 100px;
+    }
+
+    #lagrandenavbar .right-column {
+        flex-direction: row;
+        gap: 10px;
+        align-items: center;
+    }
+
+    #lagrandenavbar .form-control {
+        font-size: 13px;
+        height: 38px;
+        padding: 9px 12px;
+    }
+
+    #lagrandenavbar .btn-outline-success {
+        font-size: 13px;
+        height: 38px;
+    }
+
+    #lagrandenavbar .navbar-nav {
+        gap: 15px;
+    }
+
+    #lagrandenavbar .nav-link {
+        font-size: 14px;
+    }
+
+    /* Footer */
+    #site-footer {
+        width: 80%;
+        padding: 25px 20px;
+    }
+
+    .footer-section h5 {
+        font-size: 15px;
+    }
+
+    .footer-section p,
+    .footer-section a {
+        font-size: 13px;
+    }
+
+    .social-links img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .footer-bottom {
+        font-size: 13px;
+    }
+}

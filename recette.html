@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recettes - Délicieux</title>
+    <link rel="stylesheet" href="recette.css">
+    <link rel="stylesheet" href="header.css">
+    <script src="script.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <section id="lagrandenavbar">
+            <div class="container-fluid">
+                <!-- Logo-->
+                <div class="logo-container">
+                    <img src="source/logo.png" alt="Logo de la page" />
+                </div>
+                <!-- Colonne droite : recherche + menu -->
+                <div class="right-column">
+                    <!-- Barre de recherche -->
+                    <div class="search-container">
+                        <form class="d-flex w-100" role="search">
+                            <input id="searchInput" class="form-control" type="search"
+                                placeholder="Que recherchez-vous ?" />
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                        </form>
+                        <!-- Liste des résultats-->
+                        <ul id="resultsList" class="list-group" style="display: none;">
+                            <li class="list-group-item"><a href="samosa.html">samosa au fromage</a></li>
+                            <li class="list-group-item"><a href="soup.html">soupe courgettes-pommes</a></li>
+                            <li class="list-group-item"><a href="lasagna.html">lasagne épinards-champignons</a></li>
+                            <li class="list-group-item"><a href="kefta.html">kafta maison</a></li>
+                            <li class="list-group-item"><a href="basbousa.html">basbousa à la crème</a></li>
+                            <li class="list-group-item"><a href="contact.html">Cookies kunafa-pistache</a></li>
+                            <li class="list-group-item"><a href="salad.html">salade césar au poulet</a></li>
+                            <li class="list-group-item"><a href="contact.html">riz au poulet mariné</a></li>
+                        
+                        </ul>
+                    </div>
+                    <!-- Menu de navigation -->
+                    <nav class="navbar navbar-expand-lg p-0">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNavAltMarkup" aria-expanded="false">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                            <div class="navbar-nav">
+                                <a class="nav-link" href="page_d_acceuil.html">Acceuil</a>
+                                <a class="nav-link active" href="recette.html">Recettes</a>
+                                <a class="nav-link" href="ajouter_recette.html">Ajouter une recette</a>
+                                <a class="nav-link" href="contact.html">Contact</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </section>
+    </header>
+    
+    <!-- Section Hero -->
+    <section class="hero">
+        <div class="container">
+            <h2>Toutes nos recettes</h2>
+            <p>Découvrez nos meilleures recettes</p>
+        </div>
+    </section>
+    
+    <!-- Galerie de photos -->
+    <section class="photo-gallery">
+        <div class="container">
+            <h3>Photos de nos plats</h3>
+            <div class="gallery">
+                <div class="photo"><img src="source/samosa.jpg" alt="Samosa"></div>
+                <div class="photo"><img src="source/potato.jpg" alt="Soupe"></div>
+                <div class="photo"><img src="source/lasagne.jpg" alt="Lasagne"></div>
+                <div class="photo"><img src="source/kafta.jpg" alt="Kafta"></div>
+                <div class="photo"><img src="source/basbousa.jpg" alt="Basbousa"></div>
+                <div class="photo"><img src="source/cookies.jpg" alt="Cookies"></div>
+                <div class="photo"><img src="source/riz.jpg" alt="Riz"></div>
+                <div class="photo"><img src="source/salad.jpg" alt="Salade"></div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Filtres -->
+    <section class="filters">
+        <div class="container">
+            <h3>Filtrer par catégorie</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Toutes</button>
+                <button class="filter-btn" data-filter="entrees">Entrées</button>
+                <button class="filter-btn" data-filter="plats">Plats principaux</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="healthy">Healthy</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Recettes par catégorie -->
+    <main class="container recipes-container">
+        <!-- Entrées -->
+        <section class="category" id="entrees">
+            <h3 class="category-title">Entrées</h3>
+            <div class="recipes">
+                <!-- Samosa -->
+                <article class="recipe-card">
+                    <img src="source/samosa.jpg" class="recipe-img">
+                    <div class="recipe-info">
+                        <h4>Samosa au fromage</h4>
+                        <p class="recipe-desc">Des samosas croustillants fourrés au fromage et maïs</p>
+                        <div class="recipe-details">
+                            <span><i class="fas fa-clock"></i> 45 min</span>
+                            <span><i class="fas fa-user"></i> 4 pers</span>
+                            <span><i class="fas fa-signal"></i> Facile</span>
+                        </div>
+                        <a href="samosa.html" class="recipe-btn">Voir la recette</a>
+                    </div>
+                </article>
+                
+                <!-- Soupe -->
+                <article class="recipe-card">
+                    <img src="source/potato.jpg" alt="Soupe" class="recipe-img">
+                    <div class="recipe-info">
+                        <h4>Soupe courgettes-pommes</h4>
+                        <p class="recipe-desc">Soupe crémeuse aux courgettes et pommes de terre</p>
+                        <div class="recipe-details">
+                            <span><i class="fas fa-clock"></i> 35 min</span>
+                            <span><i class="fas fa-user"></i> 4 pers</span>
+                            <span><i class="fas fa-signal"></i> Très facile</span>
+                        </div>
+                        <a href="soup.html" class="recipe-btn">Voir la recette</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        
+        <!-- Plats principaux -->
+        <section class="category" id="plats">
+            <h3 class="category-title">Plats principaux</h3>
+            <div class="recipes">
+                <!-- Lasagne -->
+                <article class="recipe-card">
+                    <img src="source/lasagne.jpg" alt="Lasagne" class="recipe-img">
+                    <div class="recipe-info">
+                        <h4>Lasagne épinards-champignons</h4>
+                        <p class="recipe-desc">Lasagne végétarienne avec épinards et champignons</p>
+                        <div class="recipe-details">
+                            <span><i class="fas fa-clock"></i> 1h 15min</span>
+                            <span><i class="fas fa-user"></i> 6 pers</span>
+                            <span><i class="fas fa-signal"></i> Moyen</span>
+                        </div>
+                        <a href="lasagna.html" class="recipe-btn">Voir la recette</a>
+                    </div>
+                </article>
+                
+                <!-- Kafta -->
+                <article class="recipe-card">
+                    <img src="source/kafta.jpg" alt="Kafta" class="recipe-img">
+                    <div class="recipe-info">
+                        <h4>Kafta maison</h4>
+                        <p class="recipe-desc">Brochettes de viande hachée épicées au four</p>
+                        <div class="recipe-details">
+                            <span><i class="fas fa-clock"></i> 40 min</span>
+                            <span><i class="fas fa-user"></i> 4 pers</span>
+                            <span><i class="fas fa-signal"></i> Facile</span>
+                        </div>
+                        <a href="kefta.html" class="recipe-btn">Voir la recette</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        
+        <!-- Desserts -->
+        <section class="category" id="desserts">
+            <h3 class="category-title">Desserts</h3>
+            <div class="recipes">
+                <!-- Basbousa -->
+                <article class="recipe-card">
+                    <img src="source/basbousa.jpg" alt="Basbousa" class="recipe-img">
+                    <div class="recipe-info">
+                        <h4>Basbousa à la crème</h4>
+                        <p class="recipe-desc">Gâteau de semoule à la crème et sirop</p>
+                        <div class="recipe-details">
+                            <span><i class="fas fa-clock"></i> 1h 10min</span>
+                            <span><i class="fas fa-user"></i> 8 pers</span>
+                            <span><i class="fas fa-signal"></i> Moyen</span>
+                        </div>
+                        <a href="basbousa.html" class="recipe-btn">Voir la recette</a>
+                    </div>
+                </article>
+                
+                <!-- Cookies -->
+                <article class="recipe-card">
+                    <img src="source/cookies.jpg" alt="Cookies" class="recipe-img">
+                    <div class="recipe-info">
+                        <h4>Cookies kunafa-pistache</h4>
+                        <p class="recipe-desc">Cookies fourrés au kunafa et crème de pistaches</p>
+                        <div class="recipe-details">
+                            <span><i class="fas fa-clock"></i> 55 min</span>
+                            <span><i class="fas fa-user"></i> 12 cookies</span>
+                            <span><i class="fas fa-signal"></i> Moyen</span>
+                        </div>
+                        <a href="cookies.html" class="recipe-btn">Voir la recette</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        
+        <!-- Healthy -->
+        <section class="category" id="healthy">
+            <h3 class="category-title">Healthy</h3>
+            <div class="recipes">
+                <!-- Riz -->
+                <article class="recipe-card">
+                    <img src="source/riz.jpg" alt="Riz" class="recipe-img">
+                    <div class="recipe-info">
+                        <h4>Riz au poulet mariné</h4>
+                        <p class="recipe-desc">Riz basmati avec poulet épicé et sauce blanche</p>
+                        <div class="recipe-details">
+                            <span><i class="fas fa-clock"></i> 1h</span>
+                            <span><i class="fas fa-user"></i> 2 pers</span>
+                            <span><i class="fas fa-signal"></i> Moyen</span>
+                        </div>
+                        <a href="riz.html" class="recipe-btn">Voir la recette</a>
+                    </div>
+                </article>
+                
+                <!-- Salade -->
+                <article class="recipe-card">
+                    <img src="source/salad.jpg" alt="Salade" class="recipe-img">
+                    <div class="recipe-info">
+                        <h4>Salade César au poulet</h4>
+                        <p class="recipe-desc">Salade complète avec poulet, bacon et vinaigrette</p>
+                        <div class="recipe-details">
+                            <span><i class="fas fa-clock"></i> 15 min</span>
+                            <span><i class="fas fa-user"></i> 2 pers</span>
+                            <span><i class="fas fa-signal"></i> Facile</span>
+                        </div>
+                        <a href="salad.html" class="recipe-btn">Voir la recette</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer id="site-footer">
+        <div class="footer-container">
+            <!-- Section coordonnées -->
+            <div class="footer-section">
+                <h5>Contactez-nous</h5>
+                <p><b>Email :</b>CookTogether@gmail.com</p><br>
+                <p><b>Téléphone :</b> +216 71 000 111</p>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 MonSite. Tous droits réservés.
+            </div>
+    </footer>
+    
+    <script>
+        // appel du la foncution de recherche eli taamel recherche dynamique
+        setupSearch('searchInput', 'resultsList');
+        // Filtrage
+        document.querySelectorAll('.filter-btn').forEach(button => {//selectionner tt les btn filter et les parcourir un par un
+            button.addEventListener('click', () => {//Quand on clique sur un bouton, on lance ce code.
+                // tnehi classe active lel boutonet kol
+                document.querySelectorAll('.filter-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                
+                // tzid l class active ken lel bouton li tenzel alih
+                button.classList.add('active');
+                
+                const filter = button.getAttribute('data-filter');//Récupère la valeur du bouton ki tenzel ala dessert yekho valeur mtaa categorie heki
+                
+                // ki taaml filtrage bkiet les recette yetfaskho
+                document.querySelectorAll('.category').forEach(category => {
+                    if (filter === 'all' || category.id === filter) {
+                        category.style.display = 'block';
+                    } else {
+                        category.style.display = 'none';
+                    }
+                });
+            });
+        });
+        //filtrage pour la page d'acceuil
+        window.addEventListener('DOMContentLoaded', () => {//Ce code s’exécute dès que la page est chargée
+                const hash = window.location.hash.substring(1); // enlève le #
+
+                if (hash) {
+                    // cacher toutes les sections
+                    document.querySelectorAll('.category').forEach(cat => cat.style.display = 'none');
+
+                    // afficher seulement la section cliquée
+                    const section = document.getElementById(hash);
+                    if (section) section.style.display = 'block';
+
+                    // supprimer 'active' de tous les boutons
+                    document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+
+                    // mettre le bouton correspondant en active
+                    const targetBtn = document.querySelector(`.filter-btn[data-filter="${hash}"]`);
+                    if (targetBtn) targetBtn.classList.add('active');
+                }
+            });
+
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page contacct</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="ajouter_recette_et_contact.css">
+    <script src="script.js"></script>
+
+</head>
+
+<body>
+    <header>
+        <section id="lagrandenavbar">
+            <div class="container-fluid">
+                <!-- Logo-->
+                <div class="logo-container">
+                    <img src="source/logo.png" alt="Logo de la page" />
+                </div>
+                <!-- Colonne droite : recherche + menu -->
+                <div class="right-column">
+                    <!-- Barre de recherche -->
+                    <div class="search-container">
+                        <form class="d-flex w-100" role="search">
+                            <input id="searchInput" class="form-control" type="search"
+                                placeholder="Que recherchez-vous ?" />
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                        </form>
+                        <!-- Liste des résultats-->
+                        <ul id="resultsList" class="list-group" style="display: none;">
+                            <li class="list-group-item"><a href="samosa.html">samosa au fromage</a></li>
+                            <li class="list-group-item"><a href="soup.html">soupe courgettes-pommes</a></li>
+                            <li class="list-group-item"><a href="lasagna.html">lasagne épinards-champignons</a></li>
+                            <li class="list-group-item"><a href="kefta.html">kafta maison</a></li>
+                            <li class="list-group-item"><a href="basbousa.html">basbousa à la crème</a></li>
+                            <li class="list-group-item"><a href="contact.html">Cookies kunafa-pistache</a></li>
+                            <li class="list-group-item"><a href="salad.html">salade césar au poulet</a></li>
+                            <li class="list-group-item"><a href="contact.html">riz au poulet mariné</a></li>
+                        
+                        </ul>
+                    </div>
+                    <!-- Menu de navigation -->
+                    <nav class="navbar navbar-expand-lg p-0">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNavAltMarkup" aria-expanded="false">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                            <div class="navbar-nav">
+                                <a class="nav-link" href="page_d_acceuil.html">Acceuil</a>
+                                <a class="nav-link" href="recette.html">Recettes</a>
+                                <a class="nav-link" href="ajouter_recette.html">Ajouter une recette</a>
+                                <a class="nav-link active" href="contact.html">Contact</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </section>
+    </header>
+    <main>
+        <br><br>
+        <h3>Contactez-nous :</h3>
+        <form id="addRecipeForm">
+            <div class = "leform">
+                <div class="champ_nom">
+                    <label for="recipeName" class="form-label">Nom*</label>
+                    <input type="text" class="form-control" id="recipeName" required>
+                </div>
+                <div class="champ-mail">
+                        <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+                </div>
+                <div class="champ-sujet">
+                    <label for="recipesujet" class="form-label">sujet</label>
+                    <input type="text" class="form-control" id="recipesujet" required>
+                </div>
+                <div class="champ-msg">
+                    <label for="exampleFormControlTextarea1" class="form-label">Message</label>
+                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                </div>
+                <div class="form-buttons-container">
+                    <button class="btn-secondary" type="button">Annuler</button>
+                    <button class="btn-primary" type="submit">Enregistrer</button>
+                </div>
+
+
+            
+        </form>
+        <div id="successMessage" class="alert alert-success text-center mt-3" style="display:none;">
+            ✔ Votre message a été envoyé avec succès !
+        </div>
+        <!-- Section réseaux sociaux -->
+         <br><br> <h3>Liens des réseaux sociaux :</h3>
+        <div class="social-links">
+                <a href="https://fr-fr.facebook.com/" target="_blank"><img src="source/fb.jpeg" alt="Facebook"></a>
+                <a href="https://x.com/i/flow/login" target="_blank"><img src="source/twitter.jpeg" alt="Twitter"></a>
+                <a href="https://www.instagram.com/#" target="_blank"><img src="source/insta.jpeg" alt="Instagram"></a>
+                <a href="https://www.linkedin.com/home?originalSubdomain=fr" target="_blank"><img src="source/linkedin.jpeg"
+                        alt="LinkedIn"></a>
+        </div>
+    </main>
+    <footer id="site-footer">
+        <div class="footer-container">
+            
+    
+            <!-- Section coordonnées -->
+            <div class="footer-section">
+                <h5>Contactez-nous</h5>
+                <p><b>Email :</b>CookTogether@gmail.com</p><br>
+                <p><b>Téléphone :</b> +216 71 000 111</p>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 MonSite. Tous droits réservés.
+            </div>
+    </footer>
+    <script>
+        setupSearch('searchInput', 'resultsList');
+        // Sélection du formulaire et du message de succès
+        const form = document.getElementById('addRecipeForm');
+        const successMessage = document.getElementById('successMessage');
+
+        // Quand le formulaire est soumis
+        form.addEventListener('submit', function (event) {
+            event.preventDefault(); // Empêche le rechargement de la page
+
+            // Affiche le message de succès
+            successMessage.style.display = 'block';
+
+            // Optionnel : cache le message après 3 secondes
+            setTimeout(() => {
+                successMessage.style.display = 'none';
+            }, 3000);
+
+            // Réinitialise le formulaire
+            form.reset();
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    
+</body>
+</html>

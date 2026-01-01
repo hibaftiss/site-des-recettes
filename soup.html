@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="soup.css">
+    <link rel="stylesheet" href="header.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>soupe</title>
+</head>
+<body>
+    <header>
+        <section id="lagrandenavbar">
+            <div class="container-fluid">
+                <!-- Logo-->
+                <div class="logo-container">
+                    <img src="source/logo.png" alt="Logo de la page" />
+                </div>
+                <!-- Colonne droite : recherche + menu -->
+                <div class="right-column">
+                    <!-- Barre de recherche -->
+                    <div class="search-container">
+                        <form class="d-flex w-100" role="search">
+                            <input id="searchInput" class="form-control" type="search"
+                                placeholder="Que recherchez-vous ?" />
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                        </form>
+                    </div>
+                    <!-- Menu de navigation -->
+                    <nav class="navbar navbar-expand-lg p-0">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNavAltMarkup" aria-expanded="false">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                            <div class="navbar-nav">
+                                <a class="nav-link" href="#">Acceuil</a>
+                                <a class="nav-link active" href="#">Recettes</a>
+                                <a class="nav-link" href="#">Ajouter une recette</a>
+                                <a class="nav-link" href="#">À propos</a>
+                                <a class="nav-link" href="#">Contact</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </section>
+    </header>
+    <h1>soupe</h1>
+    <img src="recette/potato-zucchini-soup-5.jpg" alt="soupe" class="result">
+       <!-- Description générale -->
+    <p style="text-align:center";>
+        Une soupe simple, crémeuse et réconfortante à base de courgettes et de pommes de terre. Parfaite pour un repas rapide et savoureux.
+    </p>
+
+    <hr>
+        <!-- Section Ingrédients -->
+    <section class="ingredients">
+    <h2>Ingrédients</h2>
+    <ul>
+        <li>2 cuillères à soupe d'huile d'olive</li>
+        <li>1 oignon, finement haché</li>
+        <li>3 gousses d'ail, émincées</li>
+        <li>4 petites à moyennes courgettes, coupées en dés</li>
+        <li>2 pommes de terre, pelées et coupées en dés</li>
+        <li>4 tasses de bouillon de poulet ou de légumes</li>
+        <li>3/4 de cuillère à café de sel</li>
+        <li>1/4 de cuillère à café de thym séché</li>
+        <li>1/4 de cuillère à café de poivre noir</li>
+        <li>1 pincée de noix de muscade (facultatif)</li>
+        <li>1/2 tasse de crème liquide entière</li>
+    </ul>
+</section>
+
+<!-- Étapes avec photos -->
+<h2>Étapes de préparation</h2>
+
+<div class="grilletape">
+        <div class="etape">
+            <h3>Étape 1</h3>
+            <img src="recette/potato-zucchini-soup-7.jpg" alt="Faire revenir l'oignon" width="250">
+            <p>Dans une grande casserole, faites chauffer l'huile à feu moyen. Ajoutez l'oignon et faites-le revenir jusqu'à ce qu'il soit tendre, 6 à 8 minutes, en remuant fréquemment.</p>
+        </div>
+        
+        <div class="etape">
+            <h3>Étape 2</h3>
+            <img src="recette/potato-zucchini-soup-8.jpg" alt="Ajouter l'ail et les légumes" width="250">
+            <p>Ajoutez l'ail et faites cuire une minute de plus, puis incorporez les courgettes et les pommes de terre. Faites sauter pendant 5 minutes.</p>
+        </div>
+
+        <div class="etape">
+            <h3>Étape 3</h3>
+            <img src="recette/potato-zucchini-soup-10.jpg" alt="Ajouter le bouillon et les épices" width="250">
+            <p>Versez le bouillon, ajoutez le sel, le thym, le poivre et la noix de muscade. Mélangez. Portez à ébullition, puis réduisez le feu à moyen-doux et couvrez la casserole. Laissez mijoter 20 à 25 minutes, jusqu'à ce que les légumes soient totalement cuits.</p>
+        </div>
+
+        <div class="etape">
+            <h3>Étape 4</h3>
+            <img src="recette/potato-zucchini-soup-12.jpg" alt="Mixer la soupe" width="250">
+            <p>Incorporez la crème, puis mixez la soupe à l'aide d'un mixeur plongeant jusqu'à obtenir une texture lisse et onctueuse.</p>
+        </div>
+    </div>
+    <hr>
+    <p>
+        <a href="acceuil.html">← Retour aux recettes</a>
+    </p>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

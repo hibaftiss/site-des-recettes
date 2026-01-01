@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="riz.css">
+    <link rel="stylesheet" href="header.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Poulet mariné avec riz et sauce blanche</title>
+</head>
+<body>
+    <header>
+        <section id="lagrandenavbar">
+            <div class="container-fluid">
+                <!-- Logo-->
+                <div class="logo-container">
+                    <img src="source/logo.png" alt="Logo de la page" />
+                </div>
+                <!-- Colonne droite : recherche + menu -->
+                <div class="right-column">
+                    <!-- Barre de recherche -->
+                    <div class="search-container">
+                        <form class="d-flex w-100" role="search">
+                            <input id="searchInput" class="form-control" type="search"
+                                placeholder="Que recherchez-vous ?" />
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                        </form>
+                    </div>
+                    <!-- Menu de navigation -->
+                    <nav class="navbar navbar-expand-lg p-0">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNavAltMarkup" aria-expanded="false">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                            <div class="navbar-nav">
+                                <a class="nav-link" href="#">Acceuil</a>
+                                <a class="nav-link active" href="#">Recettes</a>
+                                <a class="nav-link" href="#">Ajouter une recette</a>
+                                <a class="nav-link" href="#">À propos</a>
+                                <a class="nav-link" href="#">Contact</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </section>
+    </header>
+    
+    <h1>Poulet mariné avec riz et sauce blanche</h1>
+    
+    <!-- Carousel Bootstrap -->
+    <div id="carouselExampleRide" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="recette/riza.jpg" class="d-block w-100" alt="Poulet mariné final">
+            </div>
+            <div class="carousel-item">
+                <img src="recette/riz 1.jpg" class="d-block w-100" alt="Poulet en marinade">
+            </div>
+            <div class="carousel-item">
+                <img src="recette/riz 2.jpg" class="d-block w-100" alt="Poulet en cuisson">
+            </div>
+            <div class="carousel-item">
+                <img src="recette/riz 3.jpg" class="d-block w-100" alt="Riz en cuisson">
+            </div>
+        </div>
+        
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <hr>
+    
+    <!-- Section Ingrédients -->
+    <section class="ingredients">
+        <h2>Ingrédients</h2>
+        
+        <h3>Pour le poulet :</h3>
+        <ul>
+            <li>900 g de blancs de poulet (environ 6)</li>
+            <li>1/4 de tasse d'huile d'olive</li>
+            <li>2 cuillères à soupe de jus de citron</li>
+            <li>1 cuillère à soupe de vinaigre blanc</li>
+            <li>3 gousses d'ail, émincées</li>
+            <li>1 cuillère à café de sel</li>
+            <li>1/2 cuillère à café de poivre noir</li>
+            <li>1 cuillère à café d'origan en poudre</li>
+            <li>1 cuillère à café d'épices mélangées ou sept épices</li>
+            <li>1/2 cuillère à café de gingembre en poudre</li>
+            <li>1/2 cuillère à café de cumin en poudre</li>
+            <li>1/2 cuillère à café de paprika en poudre</li>
+            <li>1 cuillère à soupe d'huile végétale pour la cuisson</li>
+        </ul>
+
+        <h3>Pour la sauce blanche :</h3>
+        <ul>
+            <li>3/4 de tasse de yaourt grec (170 g)</li>
+            <li>1/2 tasse de mayonnaise (115 g)</li>
+            <li>1 cuillère à soupe de vinaigre blanc</li>
+            <li>1 cuillère à soupe d'eau</li>
+            <li>1 cuillère à café de jus de citron</li>
+            <li>1-2 cuillères à café de sucre</li>
+            <li>1/2 cuillère à café de sel</li>
+            <li>1/4 de cuillère à café de poivre noir</li>
+        </ul>
+
+        <h3>Pour le riz :</h3>
+        <ul>
+            <li>2 cuillères à soupe de beurre non salé</li>
+            <li>1/2 cuillère à café de curcuma en poudre</li>
+            <li>1/4 de cuillère à café de cumin en poudre</li>
+            <li>1 1/2 tasse de riz basmati, trempé 20 minutes puis rincé</li>
+            <li>2 1/2 tasses de bouillon de poulet (ou 1 cube dilué dans 2,5 tasses d'eau chaude)</li>
+            <li>Sel et poivre au goût (une pincée de chaque)</li>
+        </ul>
+
+        <h3>Pour l'assemblage :</h3>
+        <ul>
+            <li>1 tomate hachée</li>
+            <li>Une poignée de persil haché</li>
+            <li>Sauce sriracha (facultatif)</li>
+        </ul>
+    </section>
+
+    <!-- Texte des étapes -->
+    <section class="etapes">
+        <h2>Étapes de préparation</h2>
+        
+        <h3>Pour le poulet :</h3>
+        <p>
+            1. Dans un bol, mélangez tous les ingrédients de la marinade (huile d'olive, jus de citron, vinaigre, ail, toutes les épices, sel et poivre). Mélangez bien.
+        </p>
+        <p>
+            2. Ajoutez les blancs de poulet et enrobez-les uniformément. Couvrez et laissez mariner 1 à 2 heures.
+        </p>
+        <p>
+            3. Faites chauffer l'huile végétale dans une grande poêle à feu moyen-élevé. Faites cuire le poulet 5 à 6 minutes de chaque côté, jusqu'à dorure et cuisson complète.
+        </p>
+        <p>
+            4. Retirez le poulet et laissez reposer 10 minutes avant de le couper en cubes d'environ 5 cm.
+        </p>
+
+        <h3>Pour la sauce blanche :</h3>
+        <p>
+            5. Mélangez tous les ingrédients de la sauce et conservez au réfrigérateur jusqu'au moment de servir.
+        </p>
+
+        <h3>Pour le riz :</h3>
+        <p>
+            6. Dans une grande casserole à feu moyen, faites fondre le beurre. Ajoutez le curcuma et le cumin, et faites revenir 1 minute.
+        </p>
+        <p>
+            7. Ajoutez le riz basmati et faites-le toaster en remuant pendant 4 minutes.
+        </p>
+        <p>
+            8. Versez le bouillon de poulet, ajoutez sel et poivre. Portez à ébullition.
+        </p>
+        <p>
+            9. Réduisez le feu à doux, couvrez et laissez cuire 15 minutes. Laissez reposer 15 minutes hors du feu.
+        </p>
+        <p>
+            10. Égrenez le riz à la fourchette.
+        </p>
+
+        <h3>Assemblage :</h3>
+        <p>
+            11. Servez le riz avec les morceaux de poulet, nappez de sauce blanche et garnissez de tomate et persil hachés. Ajoutez un filet de sriracha si désiré.
+        </p>
+    </section>
+
+    <hr>
+    <p>
+        <a href="acceuil.html">← Retour aux recettes</a>
+    </p>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

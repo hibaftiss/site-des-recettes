@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="kefta.css">
+    <link rel="stylesheet" href="header.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Kafta maison</title>
+</head>
+<body>
+    <header>
+        <section id="lagrandenavbar">
+            <div class="container-fluid">
+                <!-- Logo-->
+                <div class="logo-container">
+                    <img src="source/logo.png" alt="Logo de la page" />
+                </div>
+                <!-- Colonne droite : recherche + menu -->
+                <div class="right-column">
+                    <!-- Barre de recherche -->
+                    <div class="search-container">
+                        <form class="d-flex w-100" role="search">
+                            <input id="searchInput" class="form-control" type="search"
+                                placeholder="Que recherchez-vous ?" />
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                        </form>
+                    </div>
+                    <!-- Menu de navigation -->
+                    <nav class="navbar navbar-expand-lg p-0">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNavAltMarkup" aria-expanded="false">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                            <div class="navbar-nav">
+                                <a class="nav-link" href="#">Acceuil</a>
+                                <a class="nav-link active" href="#">Recettes</a>
+                                <a class="nav-link" href="#">Ajouter une recette</a>
+                                <a class="nav-link" href="#">À propos</a>
+                                <a class="nav-link" href="#">Contact</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </section>
+    </header>
+    
+    <h1>Kafta maison</h1>
+    
+    <!-- Carousel Bootstrap -->
+    <div id="carouselExampleRide" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="recette/kafta1.jpg" class="d-block w-100" alt="Kafta final">
+            </div>
+            <div class="carousel-item">
+                <img src="recette/kafta2.jpg" class="d-block w-100" alt="Mélange de viande">
+            </div>
+            <div class="carousel-item">
+                <img src="recette/kafta3.jpg" class="d-block w-100" alt="Façonnage des kaftas">
+            </div>
+        </div>
+        
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <hr>
+    
+    <!-- Section Ingrédients -->
+    <section class="ingredients">
+        <h2>Ingrédients</h2>
+        <ul>
+            <li>250 g de bœuf haché</li>
+            <li>250 g d'agneau haché</li>
+            <li>1/2 oignon, râpé ou mixé au robot culinaire</li>
+            <li>2 gousses d'ail, émincées</li>
+            <li>Une poignée de persil, finement haché</li>
+            <li>1 cuillère à café de sel</li>
+            <li>1,5 cuillère à café d'épices mélangées ou sept épices</li>
+            <li>1/2 cuillère à café de cannelle en poudre</li>
+            <li>1/4 de cuillère à café de cumin en poudre</li>
+            <li>1/4 de cuillère à café de poivre noir</li>
+            <li>Une pincée de flocons de piment rouge</li>
+        </ul>
+    </section>
+
+    <!-- Texte des étapes -->
+    <section class="etapes">
+        <h2>Étapes de préparation</h2>
+        
+        <p>
+            1. Dans un grand bol, ajoutez tous les ingrédients : les viandes hachées, l'oignon, l'ail, le persil et toutes les épices.
+        </p>
+        <p>
+            2. Mélangez bien jusqu'à ce que tout soit parfaitement combiné. Vous pouvez utiliser des mains gantées ou une cuillère, mais les mains permettent un meilleur mélange.
+        </p>
+        <p>
+            3. Façonnez le mélange de viande en forme de kebabs oblongs (allongés) comme sur les photos.
+        </p>
+        <p>
+            4. Déposez les kaftas sur une plaque de cuisson recouverte de papier sulfurisé.
+        </p>
+        <p>
+            5. Placez la plaque au réfrigérateur pendant que le four préchauffe. Cela aide les kaftas à garder leur forme.
+        </p>
+        <p>
+            6. Préchauffez le four à 180°C (350°F).
+        </p>
+        <p>
+            7. Enfournez les kaftas pendant 15 minutes, ou jusqu'à ce qu'ils soient cuits à cœur.
+        </p>
+        <p>
+            8. Facultatif : pour des bords dorés et croustillants, passez le four en mode grill pendant 2-3 minutes à la fin de la cuisson.
+        </p>
+        <p>
+            9. Servez chaud avec du riz, des légumes grillés ou dans des pains pita.
+        </p>
+    </section>
+
+    <hr>
+    <p>
+        <a href="acceuil.html">← Retour aux recettes</a>
+    </p>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

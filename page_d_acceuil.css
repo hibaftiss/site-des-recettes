@@ -1,0 +1,260 @@
+h3 {
+    font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+    font-size: 36px; /* taille du texte */
+    color: #ab7c46;
+    text-align: center;
+    margin: 40px 0 20px 0; /* tkhali espace bin les élements eli deyrin bl h3 (Haut – Droite – Bas – Gauche)*/
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2); /* ajout d'une ombre légère pour un effet visuel */
+     /* deplacement-horiz deplacement-vert flou couleur*/   
+}
+
+p {
+    text-align: center;
+}
+
+/* -------------- TABLE ------------ */
+table {
+    width: 80%; /* largeur ta3 la table */
+    margin: 30px auto;
+    border-collapse: collapse; /*fusionne les bordures des cellules adjacentes*/
+    border-radius: 12px; /* coins arrondis */
+    overflow: hidden; /*texte qui depasse la table est coupé */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+}
+
+/* Style des cellules */
+table td {
+    padding: 20px; /* espace interne */
+    text-align: center;
+    background-color: #fff8f0;
+    color: #333;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.3s; /*changement de couleur en 0.3s et transformation en 0.3s */
+}
+
+/* Effet hover sur les cellules (maaneha wa9t thot souris fou9 td) */
+table td:hover {
+    background-color: #fce6d0;
+    transform: translateY(-3px); /* déplace la cellule de 3 pixels vers le haut */
+    cursor: pointer; /*curseur tweli main */
+}
+/* Lien normal */
+table td a {
+    color: #000;
+    text-decoration: none; /* supprime le soulignement */
+    display: block; /* pour que le lien occupe toute la cellule */
+    width: 100%;
+    height: 100%;
+}
+
+/* Lien au survol (nbedel lcouleur wa9t nhot curseur fou9 l a)*/
+table td a:hover {
+    color: #8B4513;
+}
+/* ----------- CAROUSEL ------------ */
+/* Centrer le carousel et définir une largeur maximale */
+#carouselExampleCaptions {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+/* Style des images mtaa carousel */
+#carouselExampleCaptions .carousel-inner img {
+    max-height: 500px;
+    object-fit: cover;
+    transition: transform 0.3s, background-color 0.3s, filter 0.3s;
+}
+
+/* Effet hover du carousel */
+#carouselExampleCaptions .carousel-item:hover img {
+    transform: translateY(-3px); 
+    cursor: pointer;
+}
+
+/* Style du texte mtaa h5 mtaa carousel */
+#carouselExampleCaptions .carousel-caption h5 {
+    font-size: 30px;
+}
+
+#carouselExampleCaptions .carousel-caption p {
+    font-size: 15px;
+}
+
+/* Style du lien (bech l a tatlaach msatra w bl azre9 */
+#carouselExampleCaptions .carousel-caption a {
+    color: #fff;
+    text-decoration: none;
+}
+
+#carouselExampleCaptions .carousel-caption a:hover {
+    color: #fce6d0;
+}
+
+.btn-menu {
+    background-color: white;
+    border: 2px solid #ab7c46; /* bordure ta3 le bouton (epesseur style couleur)*/
+    padding: 10px 20px; /* espace interne (haut-bas)*/
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 auto 20px auto; /* centrer le bouton horizentalement */
+    transition: all 0.3s;
+}
+
+.btn-menu:hover,
+.btn-menu.active {
+    background-color: #ab7c46;
+    color: white;
+}
+/* -------- CARTES ----------- */
+.row {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.card {
+    border-radius: 12px; /* coins arrondis */
+    overflow: hidden; /* contenu qui dépasse est coupé */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: auto; 
+    max-width: 90%; 
+    margin: 0 auto 20px auto; 
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.card-img-top {
+    height: 400px;
+    object-fit: cover; /* l'image couvre toute la zone sans déformation */
+}
+
+.card-body {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-title {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.card-text {
+    font-size: 16px;
+    color: #555;
+}
+/* ------------- MEDIA QUERIES ----------- */
+/* ----- Mobiles (<768px) ----- */
+@media (max-width: 767px) {
+    h3 {
+        font-size: 24px;
+        margin: 20px 0 15px 0;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    table td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    #carouselExampleCaptions {
+        max-width: 100%;
+    }
+
+    #carouselExampleCaptions .carousel-inner img {
+        max-height: 250px;
+    }
+
+    #carouselExampleCaptions .carousel-caption h5 {
+        font-size: 18px;
+    }
+
+    #carouselExampleCaptions .carousel-caption p {
+        font-size: 12px;
+    }
+
+    .row.row-cols-2 {
+        display: flex;
+        flex-direction: column;
+        /* cartes empilées verticalement */
+        gap: 20px;
+    }
+
+    .col {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .card-img-top {
+        height: 250px;
+    }
+
+    .btn-menu {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+
+/* ----- Tablettes (768px à 991px) ----- */
+@media (min-width: 768px) and (max-width: 991px) {
+    h3 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    table {
+        width: 90%;
+    }
+
+    table td {
+        padding: 15px;
+        font-size: 15px;
+    }
+
+    #carouselExampleCaptions .carousel-inner img {
+        max-height: 300px;
+    }
+
+    #carouselExampleCaptions .carousel-caption h5 {
+        font-size: 22px;
+    }
+
+    #carouselExampleCaptions .carousel-caption p {
+        font-size: 13px;
+    }
+
+    .row.row-cols-2 {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row; 
+        gap: 15px;
+    }
+
+    .col {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    .card-img-top {
+        height: 300px;
+    }
+
+    .btn-menu {
+        padding: 9px 18px;
+        font-size: 15px;
+    }
+}

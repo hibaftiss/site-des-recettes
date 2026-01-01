@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="samosa.css">
+    <link rel="stylesheet" href="header.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+        <section id="lagrandenavbar">
+            <div class="container-fluid">
+                <!-- Logo-->
+                <div class="logo-container">
+                    <img src="source/logo.png" alt="Logo de la page" />
+                </div>
+                <!-- Colonne droite : recherche + menu -->
+                <div class="right-column">
+                    <!-- Barre de recherche -->
+                    <div class="search-container">
+                        <form class="d-flex w-100" role="search">
+                            <input id="searchInput" class="form-control" type="search"
+                                placeholder="Que recherchez-vous ?" />
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                        </form>
+                    </div>
+                    <!-- Menu de navigation -->
+                    <nav class="navbar navbar-expand-lg p-0">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNavAltMarkup" aria-expanded="false">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                            <div class="navbar-nav">
+                                <a class="nav-link" href="#">Acceuil</a>
+                                <a class="nav-link active" href="#">Recettes</a>
+                                <a class="nav-link" href="#">Ajouter une recette</a>
+                                <a class="nav-link" href="#">À propos</a>
+                                <a class="nav-link" href="#">Contact</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </section>
+    </header>
+    <h1>samosa</h1>
+    <!-- men boostrap -->
+<div id="carouselExampleRide" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="recette/cheesesamosa-2-1024x1536.jpg" class="d-block w-100">
+    </div>
+    <div class="carousel-item">
+      <img src="recette/cheesesamosa-5-1024x1536.jpg" class="d-block w-100">
+    </div>
+    <div class="carousel-item">
+      <img src="recette/cheesesamosa-8-1024x1536.jpg" class="d-block w-100">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+    <hr>
+        <!-- Section Ingrédients -->
+    <section class="ingredients">
+        <h2>Ingrédients</h2>
+        <ul>
+            <li>2 petites pommes de terre, pelées et coupées en dés (235 g au total)</li>
+            <li>1/2 tasse de grains de maïs, en conserve, égouttés</li>
+            <li>340 g de fromage américain (type Velveeta ou Kraft), râpé (soit 2 boîtes de 170 g</li>
+            <li>1 pincée de sel</li>
+            <li>1 pincée de poivre noir</li>
+            <li>1/2 paquet de feuilles de samosa (chaque paquet fait 500 g / 1 lb) – voir les notes pour des substituts (la recette donne environ 20 samosas)</li>
+            <li>1 cuillère à soupe de farine</li>
+            <li>1/2 cuillère à soupe d’eau</li>
+        </ul>
+
+        <h3>Pour la friture:</h3>
+        <ul>
+            <li>1/4 de tasse d’huile végétale</li>
+        </ul>
+    </section>
+    <section class="photos">
+        <img src="recette/samosa1.jpg" alt="Etape 1">
+        <img src="recette/samosa2.jpg" alt="Etape 2">
+        <img src="recette/samosa3.jpg" alt="Etape 3">
+    </section>
+    <!-- ======== texte des étapes ======== -->
+    <section class="etapes">
+        <h2>Étapes de préparation</h2>
+        <p>
+            1. Couvrez les dés de pommes de terre d’eau et portez à ébullition. 
+            Réduisez le feu et laissez mijoter jusqu’à ce qu’elles soient cuites, 
+            puis égouttez et écrasez-les en purée.
+        </p>
+        <p>
+            2. Mélangez la purée avec le fromage râpé, le maïs, le sel et le poivre 
+            jusqu’à obtenir un mélange homogène. Goûtez et ajustez l’assaisonnement.
+        </p>
+        <p>
+            3. Déposez une cuillère à soupe de garniture dans une feuille de samosa, 
+            pliez en triangle jusqu’à la fin. Mélangez farine + eau et scellez les bords.
+        </p>
+        <p>
+            4. Versez de l’huile dans une poêle et chauffez à feu moyen-élevé. 
+            Faites frire les samosas ~2 minutes par côté jusqu’à dorure.
+        </p>
+        <p>
+            5. Retirez et déposez sur du papier absorbant. Dégustez tièdes.
+        </p>
+    </section>
+
+    <hr>
+    <p>
+        <a href="acceuil.html">← Retour aux recettes</a>
+    </p>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
